@@ -1,0 +1,7 @@
+.vs/
+bin/
+obj/
+.env
+*.log
+node_modules/
+publish/
